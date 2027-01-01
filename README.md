@@ -1,6 +1,8 @@
 # 👋 Hi, I’m @himansu73
 
-## Exploring [SoundCraft](https://github.com/himansu73/soundcraft2.o)
+## [H73 Studio](https://github.com/himansu73/soundcraft2.o)
+
+My independent edition of SoundCraft supports creating 256 tracks at once and exporting mixes or stems up to 12 hours long, subject to file format limits.
 
 [My fork](https://github.com/himansu73/soundcraft2.o) · [Original project](https://github.com/storytold/soundcraft)
 
