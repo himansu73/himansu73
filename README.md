@@ -1,5 +1,15 @@
 # 👋 Hi, I’m @himansu73
 
+## Exploring [SoundCraft](https://github.com/storytold/soundcraft)
+
+SoundCraft is an open-source digital audio workstation built in Rust by [storytold](https://github.com/storytold) and contributors.
+
+What happens when you press Play?
+
+1. The [player](https://github.com/storytold/soundcraft/blob/main/crates/playback/src/lib.rs) gives the audio callback a snapshot of the session. When you edit a track, the interface swaps in a new snapshot without making playback wait.
+2. The [mix engine](https://github.com/storytold/soundcraft/blob/main/crates/mix/src/lib.rs) processes audio one block at a time. It applies clip fades, effects, volume and pan before routing the sound to the outputs.
+3. Exporting a mix uses the same processing code as live playback, so the same fades and automation carry over to the exported file.
+
 ## Exploring [FigCraft](https://github.com/himansu73/figcraft2.o)
 
 [My fork](https://github.com/himansu73/figcraft2.o) · [Original project](https://github.com/storytold/figcraft)
